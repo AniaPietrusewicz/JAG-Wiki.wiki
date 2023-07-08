@@ -1,3 +1,3 @@
 Welcome to the JAG-Wiki!
 
-Development environment setup
+[Development Environment Setup](https://github.com/AniaPietrusewicz/JAG-Wiki/wiki/Development-environment-setup)
